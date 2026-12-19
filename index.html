@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie Corner | Online Food Ordering</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2 class="logo">Foodie<span>Corner.</span></h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <a href="#cart" class="cart-link">
+            🛒 Cart <span id="cart-count">0</span>
+        </a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-text">
+        <p class="small-heading">GOOD FOOD, GOOD MOOD</p>
+        <h1>Delicious Food<br>Delivered To Your Door.</h1>
+        <p>
+            Fresh ingredients, amazing flavours and your
+            favourite meals delivered right to your home.
+        </p>
+        <a href="#menu" class="main-btn">Explore Menu</a>
+    </div>
+
+    <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800"
+             alt="Delicious pizza">
+    </div>
+</section>
+
+<section class="categories">
+    <h2>What Would You Like Today?</h2>
+
+    <div class="category-list">
+        <a href="#menu">🍕 Pizza</a>
+        <a href="#menu">🍔 Burger</a>
+        <a href="#menu">🍝 Pasta</a>
+        <a href="#menu">🥪 Sandwich</a>
+        <a href="#menu">🥤 Drinks</a>
+    </div>
+</section>
+
+<section class="menu-section" id="menu">
+    <div class="section-title">
+        <p>OUR MENU</p>
+        <h2>Popular Dishes</h2>
+        <span>Choose your favourite food from our menu.</span>
+    </div>
+
+    <div class="food-container" id="food-container"></div>
+</section>
+
+<section class="about-section" id="about">
+    <div>
+        <p class="small-heading">ABOUT US</p>
+        <h2>Good Food Makes<br>Every Moment Better.</h2>
+        <p>
+            Foodie Corner is an online food ordering website
+            created to make ordering delicious food simple
+            and convenient. Explore our menu and enjoy
+            your favourite dishes.
+        </p>
+    </div>
+
+    <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700"
+             alt="Fresh food">
+    </div>
+</section>
+
+<section class="cart-section" id="cart">
+    <div class="section-title">
+        <p>YOUR ORDER</p>
+        <h2>Shopping Cart</h2>
+    </div>
+
+    <div id="cart-items">
+        <p class="empty-cart">Your cart is currently empty.</p>
+    </div>
+
+    <div class="cart-total">
+        <h3>Total Amount: ₹<span id="total">0</span></h3>
+        <button class="main-btn" onclick="openCheckout()">
+            Place Order
+        </button>
+    </div>
+</section>
+
+<section class="checkout-section" id="checkout">
+    <div class="section-title">
+        <p>ALMOST THERE</p>
+        <h2>Delivery Details</h2>
+    </div>
+
+    <form id="order-form">
+        <input type="text" id="customer-name"
+               placeholder="Your Full Name" required>
+
+        <input type="tel" id="phone"
+               placeholder="Mobile Number" pattern="[0-9]{10}" required>
+
+        <textarea id="address"
+                  placeholder="Enter your delivery address"
+                  required></textarea>
+
+        <select id="payment">
+            <option value="Cash on Delivery">Cash on Delivery</option>
+        </select>
+
+        <button type="submit" class="main-btn">
+            Confirm Order
+        </button>
+    </form>
+
+    <p id="order-message"></p>
+</section>
+
+<section class="contact-section" id="contact">
+    <h2>Get In Touch</h2>
+    <p>Have questions? We would love to hear from you.</p>
+    <p>Email: foodcorner@example.com</p>
+    <p>Phone: +91 9876543210</p>
+</section>
+
+<footer>
+    <h3>Foodie Corner.</h3>
+    <p>Fresh Food. Happy Moments.</p>
+    <p>© 2026 Foodie Corner | College Project</p>
+    <p>Created by Vishnavi Dwivedi</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
